@@ -59,7 +59,7 @@
             <ul class="hero-checks">
                 <li><i data-lucide="check"></i> Sin registro</li>
                 <li><i data-lucide="check"></i> A tu ritmo</li>
-                <li><i data-lucide="check"></i> Desde tu navegador</li>
+                <li><i data-lucide="check"></i> Desde tu dispositivo de confianza</li>
             </ul>
             </div>
 
@@ -74,7 +74,7 @@
                     <img src="img/logo (1).png" class="brand-icon" alt="logo2">
                     <strong>Mi espacio</strong>
                 </div>
-                <span class="preview-badge">VISTA EN VIVO</span>
+                <span class="preview-badge">VISTA EN VIVO DE TU ESPACIO</span>
                 </div>
 
                 <div class="preview-greeting">
@@ -109,7 +109,7 @@
                 </video>
                 </div>
 
-                <!-- Burbuja flotante animada -->
+                <!-- Burbuja flotante animada de apoyo -->
                 <div class="floating-toast-card">
                 <span class="ft-icon"><i data-lucide="sparkles"></i></span>
                 <div>
@@ -142,14 +142,16 @@
                 <span class="eyebrow">LO ESENCIAL, BIEN HECHO</span>
                 <h2>Menos vueltas.<br>Más claridad.</h2>
             </div>
-            <p>No necesitas un sistema complicado. Solo un lugar sencillo para saber qué hacer, quién lo hace y para cuándo.</p>
+            <p>No necesitas un sistema complicado. Solo un lugar sencillo para 
+                saber qué hacer, quién lo hace y para cuándo.</p>
             </div>
 
             <div class="features-grid">
             <article class="feature-card card-lavender reveal">
                 <div class="f-icon icon-purple"><i data-lucide="list-todo"></i></div>
                 <h3>De la idea a la tarea</h3>
-                <p>Ponle nombre a cada pendiente y añade los detalles que necesitas para empezar sin perder el hilo.</p>
+                <p>Ponle nombre a cada pendiente y añade los detalles que necesitas 
+                    para empezar sin perder el hilo.</p>
                 <div class="f-mockup">
                 <span class="check-box"><i data-lucide="check"></i></span> Ese proyecto que tienes en mente
                 </div>
@@ -241,6 +243,7 @@
                 </div>
 
                 <form id="taskForm">
+                    <div id="formErrors" class="connection-state error" role="alert" hidden></div>
                 <input type="hidden" id="taskId">
 
                 <div class="field-group">
@@ -385,8 +388,8 @@
     <footer class="footer">
         <div class="container footer-inner">
         <div class="footer-brand">
-            <span class="brand-icon"><i data-lucide="check"></i></span>
-            <strong>planifica.</strong>
+            <img src="img/logo (1).png" class="brand-icon" alt="logo2">
+            <strong>Synapse.</strong>
         </div>
         <p class="footer-tagline">Menos pendientes en tu cabeza. Más espacio para ti.</p>
         <div class="footer-links">
@@ -397,13 +400,13 @@
         </div>
         <div class="container footer-bottom">
         <span>© 2026 Carolayn Mora. Todos los derechos reservados.</span>
-        <span>Hecho para ir paso a paso <i data-lucide="sparkles" class="tiny-icon"></i></span>
+        <span>Hecho para ir paso a paso en cada estrategia <i data-lucide="sparkles" class="tiny-icon"></i></span>
         </div>
     </footer>
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <script src="js/validacion.js"></script>
+    <script src="js/validators.js"></script>
     <script src="js/api.js"></script>
     <script src="js/taskManager.js"></script>
     <script src="js/ui.js"></script>
